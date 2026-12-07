@@ -47,8 +47,8 @@
 }
 
 .app-logo {
-    width: 66px;
-    height: 66px;
+    width: 66px !important;
+    height: 66px !important;
     object-fit: contain;
     display: block;
     background: transparent;
@@ -57,7 +57,7 @@
 
 .logo-container h2 {
     margin: 0;
-    font-size: 17px;
+    font-size: 14px;
     color: var(--text);
 }
 
