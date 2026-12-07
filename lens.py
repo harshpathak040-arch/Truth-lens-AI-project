@@ -338,7 +338,7 @@ def parse_json_safely(raw_text):
 def home():
 
     return FileResponse(
-        BASE_DIR / "lens.html"
+        BASE_DIR / "lens_extension" / "lens.html"
     )
 
 
