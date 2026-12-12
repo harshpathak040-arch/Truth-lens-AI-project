@@ -38,7 +38,7 @@ app.mount(
 # ============================================================
 
 from fastapi.middleware.cors import CORSMiddleware
-
+// fast api framework 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
