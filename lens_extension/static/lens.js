@@ -9,7 +9,7 @@ const result = document.getElementById("result");
 
 const historyBtn = document.getElementById("historyBtn");
 const historyDiv = document.getElementById("history");
-
+// history 
 const API_URL = "http://127.0.0.1:5000/api/analyze-file";
 
 console.log("TruthLens JavaScript loaded");
