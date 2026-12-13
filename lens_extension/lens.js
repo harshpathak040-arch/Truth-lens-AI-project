@@ -15,7 +15,7 @@ captureBtn.addEventListener("click", async () => {
         if (!dataUrl) {
             throw new Error("Screenshot capture failed.");
         }
-
+// context after capturing screen shot 
         status.textContent = " Sending screenshot to TruthLens...";
 
         // Convert screenshot to Blob
